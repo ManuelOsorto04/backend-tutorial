@@ -1,0 +1,1 @@
+Helps me understand the structure and things needed for a website
